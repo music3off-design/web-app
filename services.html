@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PawCare — Наши услуги</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ===== ШАПКА ===== -->
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <img class="logo-icon" src="image 1.png" alt="Лапка" />
+                <div class="logo-group">
+                    <span class="logo-text">PawCare</span>
+                    <span class="logo-sub">грумминг салон</span>
+                </div>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="index.html#contacts-footer">Контакты</a></li>
+            </ul>
+
+            <div class="header-actions">
+                <img class="header-phone-icon" src="Vector.png" alt="Телефон" />
+                <span class="header-phone">+375338654437</span>
+                <a href="index.html#offer-block" class="btn-reg">Регистрация</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================================ -->
+    <!-- ===== ХЛЕБНЫЕ КРОШКИ ===== -->
+    <!-- ============================================================ -->
+    <section class="breadcrumbs">
+        <div class="container">
+            <p><a href="index.html">Главная</a> &gt; Услуги</p>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- ===== ЗАГОЛОВОК СТРАНИЦЫ ===== -->
+    <!-- ============================================================ -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Наши услуги</h1>
+            <p>Профессиональный уход и забота для ваших любимцев</p>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- ===== КАРТОЧКИ УСЛУГ ===== -->
+    <!-- ============================================================ -->
+    <section class="services">
+        <div class="services-grid">
+            <!-- Карточка 1: Стрижка собак -->
+            <div class="service-card">
+                <div class="service-card-inner">
+                    <img class="service-icon" src="image 7.png" alt="Стрижка собак" />
+                    <div class="service-info">
+                        <h3>Стрижка собак</h3>
+                        <p>Гигиеническая и модельная стрижка, вычёсывание, мытьё, сушка, чистка ушей и стрижка когтей.</p>
+                        <span class="service-price">от 30 BYN</span>
+                        <button class="service-link" onclick="showServiceDetail('стрижка собак')">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 2: Уход за кошками -->
+            <div class="service-card">
+                <div class="service-card-inner">
+                    <img class="service-icon" src="image 8.png" alt="Уход за кошками" />
+                    <div class="service-info">
+                        <h3>Уход за кошками</h3>
+                        <p>Вычёсывание, удаление колтунов, мытьё с шампунем, сушка, стрижка когтей, чистка ушей и глаз.</p>
+                        <span class="service-price">от 30 BYN</span>
+                        <button class="service-link" onclick="showServiceDetail('уход за кошками')">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 3: SPA-процедуры -->
+            <div class="service-card">
+                <div class="service-card-inner">
+                    <img class="service-icon" src="image 6.png" alt="SPA-процедуры" />
+                    <div class="service-info">
+                        <h3>SPA-процедуры</h3>
+                        <p>Глубокое очищение шерсти и кожи, увлажняющие маски, массаж, ароматерапия, уход за подушечками лап.</p>
+                        <span class="service-price">От 45 BYN</span>
+                        <button class="service-link" onclick="showServiceDetail('SPA-процедуры')">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 4: Комплексное мытьё -->
+            <div class="service-card">
+                <div class="service-card-inner">
+                    <img class="service-icon" src="image 8.png" alt="Комплексное мытьё" />
+                    <div class="service-info">
+                        <h3>Комплексное мытьё</h3>
+                        <p>Купание с шампунем, бальзамом, сушка феном, расчёсывание.</p>
+                        <span class="service-price">От 45 BYN</span>
+                        <button class="service-link" onclick="showServiceDetail('комплексное мытьё')">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 5: Экспресс-линька -->
+            <div class="service-card">
+                <div class="service-card-inner">
+                    <img class="service-icon" src="image 9.png" alt="Экспресс-линька" />
+                    <div class="service-info">
+                        <h3>Экспресс-линька</h3>
+                        <p>Глубокое вычёсывание отмершего подшерстка, удаление колтунов, обработка кондиционером.</p>
+                        <span class="service-price">От 45 BYN</span>
+                        <button class="service-link" onclick="showServiceDetail('экспресс-линька')">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- ===== БЛОК С КОНСУЛЬТАЦИЕЙ ===== -->
+    <!-- ============================================================ -->
+    <section class="consultation">
+        <div class="container">
+            <div class="consultation-box">
+                <div class="consultation-left">
+                    <img class="consultation-paw" src="image 1.png" alt="Лапка" />
+                    <div class="consultation-text">
+                        <h2>Не знаете что выбрать?</h2>
+                        <p>Мы расскажем подробный уход для вашего любимца!</p>
+                    </div>
+                </div>
+                <div class="consultation-right">
+                    <a href="index.html#offer-block" class="btn-consult">Получить консультацию</a>
+                    <img class="consultation-dog" src="image 10.png" alt="Песик" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- ===== ПОДВАЛ ===== -->
+    <!-- ============================================================ -->
+    <footer class="footer" id="contacts-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">
+                        <span class="footer-logo-text">PawCare</span>
+                        <span class="footer-logo-sub">грумминг салон</span>
+                    </div>
+                </div>
+                <div>
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="index.html#contacts-footer">Контакты</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li><a href="services.html">Стрижка</a></li>
+                        <li><a href="services.html">Генеральный уход</a></li>
+                        <li><a href="services.html">SPA-процедуры</a></li>
+                        <li><a href="services.html">Экспресс-линька</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Контакты</h4>
+                    <ul class="contacts">
+                        <li>
+                            <img class="contact-icon" src="Vector.png" alt="Телефон" />
+                            +375333354437
+                        </li>
+                        <li>
+                            <img class="contact-icon" src="Vector (1).png" alt="Адрес" />
+                            г. Пинск ул. Советская 20
+                        </li>
+                        <li>
+                            <img class="contact-icon" src="Vector (2).png" alt="Время" />
+                            Ежедневно с 10:00-20:00
+                        </li>
+                    </ul>
+                    <div class="extra-icons">
+                        <img class="contact-icon" src="Vector (3).png" alt="Иконка 3" />
+                        <img class="contact-icon" src="Vector (4).png" alt="Иконка 4" />
+                        <img class="contact-icon" src="Vector (5).png" alt="Иконка 5" />
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 PawCare. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

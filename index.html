@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PawCare — Груминг салон</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ============================================================ -->
+    <!-- ===== ШАПКА ===== -->
+    <!-- ============================================================ -->
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <img class="logo-icon" src="image 1.png" alt="Лапка" />
+                <div class="logo-group">
+                    <span class="logo-text">PawCare</span>
+                    <span class="logo-sub">грумминг салон</span>
+                </div>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="#contacts-footer">Контакты</a></li>
+            </ul>
+
+            <div class="header-actions">
+                <img class="header-phone-icon" src="Vector.png" alt="Телефон" />
+                <span class="header-phone">+375338654437</span>
+                <a href="index.html#offer-block" class="btn-reg">Регистрация</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================================ -->
+    <!-- ===== ГЛАВНЫЙ ЭКРАН ===== -->
+    <!-- ============================================================ -->
+    <section class="hero">
+        <div class="container hero-flex">
+            <div class="hero-text">
+                <h1>Профессиональный уход за вашим питомцем с <span>любовью</span></h1>
+                <p>Груминг салон PawCare – забота, комфорт и красота для ваших любимцев</p>
+                <div class="hero-buttons">
+                    <a href="index.html#offer-block" class="btn-primary">Записаться онлайн</a>
+                    <a href="services.html" class="btn-secondary">Наши услуги</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="image 2.png" alt="Собачка" />
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- ===== СЕКЦИЯ СО СКИДКОЙ + ФОРМА ===== -->
+    <!-- ============================================================ -->
+    <section class="offer-block" id="offer-block">
+        <div class="offer-content">
+            <img class="offer-gift" src="image 4.png" alt="Подарок" />
+            <div class="offer-text">
+                <h2>
+                    Запишитесь и получите<br />
+                    скидку 10% на первый<br />
+                    визит!
+                </h2>
+                <p>Начните заботу о питомце с выгодой</p>
+            </div>
+            <img class="offer-dog" src="image 3.png" alt="Собачка" />
+            <div class="offer-form">
+                <form id="discountForm">
+                    <div class="offer-form-group">
+                        <label>Ваше ФИО</label>
+                        <input type="text" id="fullName" placeholder="Иванов Иван Иванович" required />
+                    </div>
+                    <div class="offer-form-group">
+                        <label>Телефон</label>
+                        <input type="tel" id="phone" placeholder="+375 (29) 123-45-67" required />
+                    </div>
+                    <div class="offer-form-check">
+                        <input type="checkbox" id="agreement" required />
+                        <label for="agreement">Пользовательское соглашение</label>
+                    </div>
+                    <button type="submit" class="btn-submit">Получить скидку</button>
+                </form>
+                <div id="successMessage" style="display: none; padding: 30px 20px; background: #4CAF50; color: white; border-radius: 12px; text-align: center; font-size: 18px;">
+                    <div style="font-size: 50px; margin-bottom: 10px;">✅</div>
+                    <strong>Спасибо за заявку!</strong><br />
+                    Мы свяжемся с вами в ближайшее время.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- ===== ПОДВАЛ ===== -->
+    <!-- ============================================================ -->
+    <footer class="footer footer-main" id="contacts-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">
+                        <span class="footer-logo-text">PawCare</span>
+                        <span class="footer-logo-sub">грумминг салон</span>
+                    </div>
+                </div>
+                <div>
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="#contacts-footer">Контакты</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li><a href="services.html">Стрижка</a></li>
+                        <li><a href="services.html">Генеральный уход</a></li>
+                        <li><a href="services.html">SPA-процедуры</a></li>
+                        <li><a href="services.html">Экспресс-линька</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Контакты</h4>
+                    <ul class="contacts">
+                        <li>
+                            <img class="contact-icon" src="Vector.png" alt="Телефон" />
+                            +375333354437
+                        </li>
+                        <li>
+                            <img class="contact-icon" src="Vector (1).png" alt="Адрес" />
+                            г. Пинск ул. Советская 20
+                        </li>
+                        <li>
+                            <img class="contact-icon" src="Vector (2).png" alt="Время" />
+                            Ежедневно с 10:00-20:00
+                        </li>
+                    </ul>
+                    <div class="extra-icons">
+                        <img class="contact-icon" src="Vector (3).png" alt="Иконка 3" />
+                        <img class="contact-icon" src="Vector (4).png" alt="Иконка 4" />
+                        <img class="contact-icon" src="Vector (5).png" alt="Иконка 5" />
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 PawCare. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
